@@ -30,6 +30,24 @@ This project include a package "gpio" to use port as in Arduino.
 
 ## Fade
 
+### Original
+
+### WithGPIO
+
+### WithGPIOPlus
+
 ## AnalogRead
+
+### ReadPotentiometer
+
+### ReadPotentiometerFadeLEDWithGPIO
+ 
+### ReadPotentiometerWithGPIO
+ 
+### ReadVaristancesAndPotentiometerWithGPIO
+
+## Usefull-Librairies
+
+### ArduinoUno
 
 
